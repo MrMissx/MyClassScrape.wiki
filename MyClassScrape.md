@@ -13,6 +13,7 @@ CommandInvokeError(Command raised an exception: ContentTypeError: 0, message='At
 `
 
 What's going on behind this was from this early month (March 2022) Binus has completely remove their class schedule site ([myclass.apps.binus.ac.id](https://myclass.apps.binus.ac.id/Home/Index))  + the API site. Redirecting (forcing) the bot to use the [new site](https://newbinusmaya.binus.ac.id/) to authenticate as you can see with this screenshot of request to the site
+
 ![](https://cdn.discordapp.com/attachments/776027239258521611/949243006626717766/unknown.png)
 
 This change is a huge drawback for this bot and me myself as the developer don't really have the time to remodel the code (Can't give you a fix in the near future).
