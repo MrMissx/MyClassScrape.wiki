@@ -12,7 +12,7 @@ Some of you might see an error like this lately
 CommandInvokeError(Command raised an exception: ContentTypeError: 0, message='Attempt to decode JSON with unexpected mimetype: text/html', url=URL('https://newbinusmaya.binus.ac.id/Auth/Login'))
 `
 
-What's going on behind this was from this early month (March 2022) Binus has completely remove their class schedule site ([myclass.apps.binus.ac.id](https://myclass.apps.binus.ac.id/Home/Index))  + the API site. Redirecting (forcing) the bot to use the [new site](https://newbinusmaya.binus.ac.id/) to authenticate as you can see with this screenshot of request to the site
+What's going on behind this was from this early month (March 2022) Binus has completely remove their class schedule site ([myclass](https://myclass.apps.binus.ac.id/Home/Index))  + the API site. Redirecting (forcing) the bot to use the [new site](https://newbinusmaya.binus.ac.id/) to authenticate as you can see with this screenshot of request to the site
 
 ![](https://cdn.discordapp.com/attachments/776027239258521611/949243006626717766/unknown.png)
 
