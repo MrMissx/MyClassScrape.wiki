@@ -18,6 +18,8 @@ What's going on behind this was from this early month (March 2022) Binus has com
 
 This change is a huge drawback for this bot and me myself as the developer don't really have the time to remodel the code (Can't give you a fix in the near future).
 
+There are some other reason beside the site(API) removal. But those above are the main reason I'm dropping this bot.
+
 So, as the MyClass site was removed I'm also dropping this bot. Maybe in the future I'll consider to resume this bot. The this repository will be archived. Anyone is free to fork and implement the fix that you want.
 
 Thank you for using this bot 🙂
