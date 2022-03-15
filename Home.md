@@ -16,7 +16,7 @@ What's going on behind this was from this early month (March 2022) Binus has com
 
 ![](https://cdn.discordapp.com/attachments/776027239258521611/949243006626717766/unknown.png)
 
-This change is a huge drawback for this bot and me myself as the developer don't really have the time to remodel the code (Can't give you a fix in the near future).
+This change is a huge drawback for this bot and me myself as the developer don't really have the time to remodel the code (Can't give you a fix in the near future). *I've found one way to bypass this but I don't think this method is a decent way.
 
 There are some other reason beside the site(API) removal. But those above are the main reason I'm dropping this bot.
 
